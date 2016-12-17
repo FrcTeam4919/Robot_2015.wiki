@@ -22,12 +22,10 @@ What is the plan or strategy for driving the robot to desired locations?
 
 
 bag and tag and tags
-Because responding db34a2b50c to the question “What software is on the Robot?” programmers created the concept of tags. So 
-
-
-http://git-scm.com/book/en/v2/Git-Basics-Tagging
+Because responding db34a2b50c to the question “What software is on the Robot?” programmers created the concept of tags. So http://git-scm.com/book/en/v2/Git-Basics-Tagging
 
 By default, the git push command doesn’t transfer tags to remote servers. You will have to explicitly push tags to a shared server after you have created them. This process is just like sharing remote branches – you can run git push origin [tagname].
+
 https://wpilib.screenstepslive.com/s/4485/m/13810/l/241909-using-limit-switches-to-control-behavior
 
 Last weekend the build team completed the chassis and the electrical and software teams tested the drive train and it was not behaving as expected. The software team also added the code for the lift system and started working on the autonomous code. We found we should not rely on the GitHub Client to sync changes from the remote repository and instead use the command line to pull and push -always “git pull” before “git push” 
